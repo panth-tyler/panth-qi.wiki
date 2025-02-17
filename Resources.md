@@ -1,5 +1,3 @@
-# Resources
-
 ## AHRQ SAS QI Software
 
 Visit the [SAQ QI Software](https://qualityindicators.ahrq.gov/software/sas_qi) page on the AHRQ Quality Indicators (QI) website for:
