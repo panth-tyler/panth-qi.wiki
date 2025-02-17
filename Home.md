@@ -1,5 +1,3 @@
-# Home
-
 ## AHRQ SAS QI Repository
 
 Welcome to the Agency for Healthcare Research and Quality (AHRQ) Quality Indicators (QIs) SAS Software repository! 
