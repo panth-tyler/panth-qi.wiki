@@ -1,5 +1,3 @@
-# Getting Started
-
 Agency for Healthcare Research and Quality (AHRQ) Quality Indicators (QI) software is updated annually to reflect changes in the AHRQ QI technical specifications. New software versions and updated technical specifications are released simultaneously.
 
 Routine annual updates include new:
