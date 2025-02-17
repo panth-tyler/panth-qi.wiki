@@ -1,5 +1,3 @@
-# Contributing to AHRQ SAS QI Software
-
 Thank you for your interest in the AHRQ Quality Indicators (QIs). As you work with the AHRQ SAS QI Software you may report any issues you run into (ie. errors or gaps in our documentation) or suggest improvements.
 
 This document explains our contribution process and how you can get involved.
