@@ -11,3 +11,5 @@ AHRQ's SAS QI is a set of programs that run using SAS Software. To use this code
 Please learn more about SAS QI on the [AHRQ QI website](https://qualityindicators.ahrq.gov/software/sas_qi).
 
 Thank you for your contributions!
+
+_Disclaimer: The statements and opinions expressed are solely of the authors and do not represent any official position of the Agency for Healthcare Research & Quality, the Department of Health and Human Services, or the U.S. Government._
